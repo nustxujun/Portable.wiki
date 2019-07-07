@@ -3,7 +3,7 @@
 A collection of experiments.
 
 ### Feature
-- [x] [Physically based rendering (Cook-Torrance)](https://github.com/nustxujun/Portable/wiki/PBR)
+- [x] [Physically based rendering (Cook-Torrance)](https://github.com/nustxujun/Portable/wiki/PBR-and-IBL)
 - [x] [Standard deferred rendering](https://github.com/nustxujun/Portable/wiki/Deferred-rendering)
 - [x] [Tile based deferred lighting](https://github.com/nustxujun/Portable/wiki/Tiled-based-rendering)
 - [x] [Clustered based deferred lighting](https://github.com/nustxujun/Portable/wiki/Clustered-rendering)
