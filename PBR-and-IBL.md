@@ -12,11 +12,12 @@ PBR最基本的实现,基本拷贝了下[learnopengl](https://learnopengl.com/)�
 
 ![LUT](https://github.com/nustxujun/Portable/blob/master/media/IBL_BRDF_LUT.png)
 
+ come from [BRDF Generator](https://github.com/HectorMF/BRDFGenerator)
+
 4. PBR直接光照部分效果和传统模型区别不大, 关键是加上IBL以后才显出真正效果 
 
 
 
- come from [BRDF Generator](https://github.com/HectorMF/BRDFGenerator)
 ### 参考
 * [理论知识](https://learnopengl.com/PBR/Theory)
 * [参考代码](https://learnopengl.com/PBR/Lighting)
