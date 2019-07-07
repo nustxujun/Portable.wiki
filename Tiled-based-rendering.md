@@ -1,4 +1,4 @@
-![](https://github.com/nustxujun/Portable/blob/master/img/cdr.png)
+![](https://github.com/nustxujun/Portable/blob/master/img/tbr.png)
 
 颜色越亮代表接受的光源越多,可以看到边缘部分比其他部分都亮
 
