@@ -9,6 +9,8 @@
 
 顺便light volumes的绘制可以利用instancing, instance buffer内只需要带上index信息
 
+个人感觉lighting volume的方式适合远处的光源, 比如路灯.这类光源很容易被各个阶段的剔除算法给剔除.
+
 ### 参考
 延时渲染流程直接上 learnopengl 挺好 https://learnopengl.com/Advanced-Lighting/Deferred-Shading
 
