@@ -1,3 +1,4 @@
+![](https://github.com/nustxujun/Portable/blob/master/img/cdr.png)
 ### 流程
 pass 1: 直接根据划分好的区域计算frustum范围,并进行光源的剔除, 因为是直接在z上划分, 所以不需要深度信息(区别于tbr)
 
