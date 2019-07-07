@@ -12,6 +12,8 @@ A collection of experiments.
 - [x] Screen space reflections
 - [x] Screen space ambient occlusion
 - [x] Parallax occlusion mapping
+- [x] Camera motion blur
+- [x] Object motion blur(from unity)
 - [ ] Stochastic SSR 
 - [ ] Sphere harmonic lighting
 - [ ] VSM ESM
