@@ -1,5 +1,5 @@
 
-![](https://raw.githubusercontent.com/nustxujun/Portable/master/img/pbr_m_r.png)
+![](https://raw.githubusercontent.com/nustxujun/Portable/master/img/pbr_r_m.png)
 
 PBR最基本的实现,基本拷贝了下[learnopengl](https://learnopengl.com/)的代码,然后转成hlsl,采的brdf是用镜面反射cook-torrance, 漫反射lambert
 
