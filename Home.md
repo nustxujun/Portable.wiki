@@ -17,3 +17,4 @@ A collection of experiments.
 - [ ] Stochastic SSR 
 - [ ] Sphere harmonic lighting
 - [ ] VSM ESM
+- [ ] TAA
