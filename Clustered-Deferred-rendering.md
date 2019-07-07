@@ -9,3 +9,7 @@ tbr的分辨率可以是cdr的4倍,也就是更细致4倍
 
 2. 使用compute shader时注意线程的分配,我的做法是对光源求交时多分配几个线程,记得注意线程数量的限制
 
+### 参考
+内容不多,好像也没找到什么特别好的文章, 基本参考那个PPT
+
+这里有个不错的实现 https://github.com/KiyaKandar/Clustered-Lighting 
