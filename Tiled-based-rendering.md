@@ -1,3 +1,7 @@
+![](https://github.com/nustxujun/Portable/blob/master/img/cdr.png)
+
+颜色越亮代表接受的光源越多,可以看到边缘部分比其他部分都亮
+
 ### 基本流程
 
 pass 1: 绘制gbuffer或者pre z 得到depth信息
