@@ -8,7 +8,7 @@ A collection of experiments.
 - [x] [Tile based deferred lighting](https://github.com/nustxujun/Portable/wiki/Tiled-based-rendering)
 - [x] [Clustered based deferred lighting](https://github.com/nustxujun/Portable/wiki/Clustered-rendering)
 - [x] Cascaded Shadow Mapping
-- [x] Parallax corrected cubemap
+- [x] [Parallax corrected cubemap](https://github.com/nustxujun/Portable/wiki/Parallax-corrected-cubemap)
 - [x] Screen space reflections
 - [x] Screen space ambient occlusion
 - [x] Parallax occlusion mapping
