@@ -14,7 +14,8 @@ A collection of experiments.
 - [x] Parallax occlusion mapping
 - [x] Camera motion blur
 - [x] Object motion blur(from unity)
+- [x] [Irradiance volumes](https://github.com/nustxujun/Portable/wiki/Irradiance-volumes)
+- [x] TAA
 - [ ] Stochastic SSR 
 - [ ] Sphere harmonic lighting
 - [ ] VSM ESM
-- [ ] TAA
