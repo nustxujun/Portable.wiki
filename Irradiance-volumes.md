@@ -1,4 +1,5 @@
 ![](https://github.com/nustxujun/Portable/blob/master/img/sh_iv.png)
+每个irradiance volume的场景渲染没使用光照,直接使用物体本身的颜色, 所以结果稍微有些夸张
 
 ### 流程
 1. 加载或者预计算球谐系数.
