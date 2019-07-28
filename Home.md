@@ -16,3 +16,4 @@ A collection of experiments.
 11. Object motion blur(from unity)
 12. [Irradiance volumes](https://github.com/nustxujun/Portable/wiki/Irradiance-volumes)
 13. TAA
+14. [Separable subsurface scattering](https://github.com/nustxujun/Portable/wiki/Separable-subsurface-scattering)
