@@ -9,6 +9,7 @@
 
 2. 利用texture3d来保存一些信息来加速运算, 这个霜寒有实现,有时间可以看看实现一套.
 
+3. 雾本身应该还受间接光的影响, 这样在直接光照不到的地方不至于一片黑
 ### 参考
 [基于物理的大气渲染](https://note.youdao.com/ynoteshare1/index.html?id=89011e8600970e6357432eb0f8b6792b&type=note)
 
